@@ -1,6 +1,6 @@
-**Commands**
+**Commands**  
 + Test
-**Logs**
+**Logs**  
 + Test 2
-**Other Functions**
+**Other Functions**  
 + Test 3
