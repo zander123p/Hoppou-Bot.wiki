@@ -1,3 +1,8 @@
 **Commands**
+***
+
 **Logs**
+***
+
 **Other Functions**
+***
