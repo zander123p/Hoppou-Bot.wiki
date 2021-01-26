@@ -3,3 +3,6 @@ Hoppou Bot is a discord bot designed to be focused around hoppou and hoppou rela
 
 ## What Language Does Hoppou Bot Use?
 Hoppou Bot uses Discord.js.
+
+## Setup
+[Bot Setup](https://github.com/zander123p/Hoppou-Bot/wiki/Bot-Setup)
