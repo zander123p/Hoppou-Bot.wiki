@@ -1,5 +1,5 @@
 # Features
-> [SetLog](https://github.com/zander123p/Hoppou-Bot/wiki/Set-Log)  
+> [Reaction Roles](https://github.com/zander123p/Hoppou-Bot/wiki/Reaction-Roles)  
 # Logs
 > Channel Create
 
