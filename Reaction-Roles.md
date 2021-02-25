@@ -14,3 +14,9 @@ All together it should look something like this
 ```
 p!addReactionRole 812328696878596166 @Nekos 😆
 ```
+
+## Removing A Reaction Role
+Removing a reaction role is as simple as using the `removeReactionRole` command
+```
+p!removeReactionRole <Message ID>
+```
