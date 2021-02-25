@@ -16,7 +16,7 @@ p!addReactionRole 812328696878596166 @Nekos 😆
 ```
 
 ## Removing A Reaction Role
-Removing a reaction role is as simple as using the `removeReactionRole` command
+Removing a reaction role is as simple as using the `removeReactionRole` command; an additional reminder that this will wipe **all** reaction roles from a message
 ```
 p!removeReactionRole <Message ID>
 ```
