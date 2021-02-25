@@ -1,15 +1,15 @@
 # Features
-> [Reaction Roles](https://github.com/zander123p/Hoppou-Bot/wiki/Reaction-Roles)  
+* [Reaction Roles](https://github.com/zander123p/Hoppou-Bot/wiki/Reaction-Roles)  
 # Logs
-> Channel Create
+* Channel Create
 
-> Channel Delete
+* Channel Delete
 
-> Channel Pins Update (Add or Remove)
+* Channel Pins Update (Add or Remove)
 
-> Channel Changed
+* Channel Changed
 
-> Emoji Create
+* Emoji Create
 
 > Emoji Delete
 
