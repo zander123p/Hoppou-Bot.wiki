@@ -11,46 +11,46 @@
 
 * Emoji Create
 
-> Emoji Delete
+* Emoji Delete
 
-> Emoji Changed
+* Emoji Changed
 
-> Ban
+* Ban
 
-> Unban
+* Unban
 
-> Kick
+* Kick
 
-> Member Join
+* Member Join
 
-> Member Leave
+* Member Leave
 
-> ~~Member Mute~~
+* ~~Member Mute~~
 
-> Member Role Changed
+* Member Role Changed
 
-> Member Changed (Nickname)
+* Member Changed (Nickname)
 
-> Member Warn
+* Member Warn
 
-> Server Changed (Server Name)
+* Server Changed (Server Name)
 
-> Invite Create
+* Invite Create
 
-> Invite Delete
+* Invite Delete
 
-> Message Delete
+* Message Delete
 
-> Message Changed
+* Message Changed
 
-> Message Purge
+* Message Purge
 
-> ~~Message Reaction Remove All~~
+* ~~Message Reaction Remove All~~
 
-> Role Create
+* Role Create
 
-> Role Delete
+* Role Delete
 
-> Role Changed
+* Role Changed
 
-> ~~User Update~~
+* ~~User Update~~
