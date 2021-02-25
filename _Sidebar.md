@@ -1,5 +1,6 @@
 # Features
-* [Reaction Roles](https://github.com/zander123p/Hoppou-Bot/wiki/Reaction-Roles)  
+* [Reaction Roles](https://github.com/zander123p/Hoppou-Bot/wiki/Reaction-Roles)
+* [Voice Channel Tracking](https://github.com/zander123p/Hoppou-Bot/wiki/Voice-Channel-Tracker)
 # Logs
 * Channel Create
 
