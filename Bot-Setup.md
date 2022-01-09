@@ -46,6 +46,8 @@ To enable modules use the command:
 /modules
 ```
 And select the modules you want to enable from the list.
+Important Notice!
+Disabling a module will remove all settings applied to it. This may change in the future.
 
 ## Part 3 - Logs
 Oke good job making it this far! Next we're moving on to the logs, using the command `/log set [channel]` we can see all the available logs that the bot can use and like with permissions, we can pick all the logs we want the channel to have.
