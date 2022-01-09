@@ -46,7 +46,9 @@ To enable modules use the command:
 /modules
 ```
 And select the modules you want to enable from the list.
+
 Important Notice!
+
 Disabling a module will remove all settings applied to it. This may change in the future.
 
 ## Part 3 - Logs
