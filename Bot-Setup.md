@@ -39,8 +39,16 @@ Now what about giving someone limited access to the bot? For that we just need t
 ```
 This will function the same way as it was with the permissions including the master permissions.
 
-## Part 2 - Logs
+## Part 2 - Modules
+As of update 2.0, Hoppou Bot makes use of Modules that are simple to enable or disable. Most non-core systems in Hoppou Bot are put into modules like logs, reaction roles, etc.
+To enable modules use the command:
+```
+/modules
+```
+And select the modules you want to enable from the list.
+
+## Part 3 - Logs
 Oke good job making it this far! Next we're moving on to the logs, using the command `/log set [channel]` we can see all the available logs that the bot can use and like with permissions, we can pick all the logs we want the channel to have.
 
-## Part 3 - General Commands
+## Part 4 - General Commands
 Currently the help command is being re-written but by typing '/' you can see all the commands Hoppou Bot can use.
